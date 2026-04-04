@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stránky Kryštofa Hanče</title>
+    <style>
+        body {
+            font-family: 'Bahnschrift', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #FFFBD6;
+        }
+        header {
+            background-color: #FAEA0F;
+            color: black;
+            text-align: left;
+            padding: 10px 15px;
+        }
+        nav {
+            background-color: #C7A500;
+            color: black;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+        }
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #575757;
+            color: white;
+            border-radius: 5px;
+        }
+        .content {
+            text-align: left;
+            margin: 20px;
+        }
+        .content h3 {
+            text-align: left;
+        }
+    </style>
+    <script>
+        function checkPassword() {
+            const password = prompt("Zadejte heslo pro přístup:");
+            const correctPassword = "ZINEDINEZIDAN";
+
+            if (password === correctPassword) {
+                window.location.href = "krystof_hanc_web_osobni_povoleno.html";
+            } else {
+                alert("Nesprávné heslo. Přístup zamítnut.");
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Webové stránky Kryštofa Hanče</h1>
+    </header>
+    <nav>
+        <a href="krystof_hanc_web.html">Úvod</a>
+        <a href="#about">O Mně</a>
+        <a href="krystof_hanc_web_moje_prace.html">Moje práce</a>
+        <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
+        <a href="#" onclick="checkPassword(); return false;">Osobní</a>
+    </nav>
+    <div class="content">
+        <h3>Zdejte heslo</h3>
+    </div>
+</body>
+</html>

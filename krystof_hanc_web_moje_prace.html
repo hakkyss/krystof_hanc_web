@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje práce - Kryštof Hanč</title>
+    <style>
+        body {
+            font-family: 'Bahnschrift', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: white;
+        }
+        header {
+            background-color: #FAEA0F;
+            color: black;
+            text-align: left;
+            padding: 10px 15px;
+        }
+        nav {
+            background-color: #C7A500;
+            color: black;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+        }
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #575757;
+            color: white;
+            border-radius: 5px;
+        }
+        .content {
+            padding: 20px;
+        }
+        .work-item {
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: auto;
+            transition: transform 0.3s ease;
+        }
+        .work-item:hover {
+            transform: scale(1.02);
+        }   
+        .work-item img {
+            width: 200px;
+            height: auto;
+            border-radius: 5px;
+            border: 2px solid #C7A500;
+        }
+        .description {
+            font-size: 1rem;
+            color: black;
+            line-height: 1.4;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            margin-bottom: 5px;
+            margin-top: 5px;
+        }
+        .author {
+            font-style: italic;
+            color: gray;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+    </style>
+<script>
+    function openpdf(url) {
+        window.open(url, "_blank"); 
+    }
+</script>
+<script>
+    function openPage(){
+        window.location.href = "https://mdc.natur.cuni.cz/data/datahub/map_viewer/student_outputs/thematic_cartography/2023/hanc_krystof.html";
+    }
+</script>
+</head>
+<body>
+    <header>
+        <h1>Moje práce - Kryštof Hanč</h1>
+    </header>
+    <nav>
+        <a href="krystof_hanc_web.html">Úvod</a>
+        <a href="krystof_hanc_web_o_me.html">O Mně</a>
+        <a href="krystof_hanc_web_moje_prace.html">Moje práce</a>
+        <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
+        <a href="krystof_hanc_web_osobni.html" onclick="checkPassword()">Osobní</a>
+    </nav>
+    <div class="content">
+        <h2>Seznam prací</h2>
+        <div class="scroll-container">
+            
+            <div class="work-item" onclick="openpdf('analyza_ukrajinskch_azylantu_na_urovni_obci.pdf')">
+                <img src="nahled_uk_analyza_obce.png" alt="Analýza ukrajinských uprchlíků na úrovni obcí">
+                <h3>Analýza rozmístění ukrajinských uprchlíků na úrovni obcí</h3>
+                <p>Práce obsahuje syntetickou mapu rozmístění ukrajinských uprchlíků v Česku na úrovni obcí k 31.3.2023. Dále obsahuje informace o věkové a pohlavní struktuře s vývojem v čase a vývoj počtu v čase ve vybraných obcích. Analytický text shrnuje veškeré poznatky analýzy.</p>
+                <p class="author">Kryštof Hanč, Marek Novotný (2025)</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('analyza_autobusovych_zastavek_nymburk.pdf')">
+                <img src="nahled_autobusove_zastavky.png" alt= "analýza autobusových zastávek Nymburk" >
+                <h3>Analýza autobusových zastávek Nymburk</h3>
+                <p> Mapa hodnotí efektivitu autobusové dopravy v Nymburce a vypracovává varianty umístění nových zastávek. Byla vypracována v rámci předmětu Aplikace GIS v sociální geografii</p>
+                <p class="author">Kryětof Hanč (2024)</p>
+            </div> 
+
+            <div class="work-item" onclick="openpdf('analyza_autobusovych_zastavek_nymburk.pdf')">
+                <img src="nahled_autobusove_zastavky.png" alt= "analýza autobusových zastávek Nymburk" >
+                <h3>Analýza autobusových zastávek Nymburk</h3>
+                <p> Mapa hodnotí efektivitu autobusové dopravy v Nymburce a vypracovává varianty umístění nových zastávek. Byla vypracována v rámci předmětu Aplikace GIS v sociální geografii</p>
+                <p class="author">Kryětof Hanč (2024)</p>
+            </div> 
+            
+            <div class="work-item" onclick="openpdf('UP_predni_kopanina.pdf')">
+                <img src="UP_predni_kopanina_nahled.png" alt="Náhled práce 3">
+                <h3>Návrh územního plánu přední kopaniny</h3>
+                <p>Práce v rámci předmětu Územní plánování a Urbanismus.</p>
+                <p class="author">Kryštof Hanč (2023)</p>
+            </div>
+
+            <div class="work-item" onclick="open('//mdc.natur.cuni.cz/data/datahub/map_viewer/student_outputs/thematic_cartography/2023/hanc_krystof.html')">
+                <img src="nahled_stoplersteiny.png" alt="Židovské památky a stolpersteine v Praze (MDC)">
+                <h3>Židovské památky a stolpersteine v Praze (prvotina)</h3>
+                <p></p>
+                <p class="author">Kryštof Hanč (2023)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
