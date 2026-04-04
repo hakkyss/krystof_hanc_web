@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osobní - Kryštof Hanč</title>
+    <style>
+        body {
+            font-family: 'Bahnschrift', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #FFFBD6;
+        }
+        header {
+            background-color: #FAEA0F;
+            color: black;
+            text-align: left;
+            padding: 10px 15px;
+        }
+        nav {
+            background-color: #C7A500;
+            color: black;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 10px 0;
+        }
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #575757;
+            color: white;
+            border-radius: 5px;
+        }
+        .content {
+            padding: 20px;
+        }
+        .content h2 {
+            color: #7e7d5a;
+            margin-bottom: 10px;
+        }
+        .content a {
+            display: block;
+            font-size: 1rem;
+            color: #333;
+            text-decoration: none;
+            margin: 5px 0;
+            padding: 5px 10px;
+            border-left: 4px solid #C7A500;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+        .content a:hover {
+            background-color: #f5d04c;
+            border-color: #575757;
+        }
+        .content a::before {
+            content: "> ";
+            color: #C7A500;
+        }
+        @media (max-width: 700px) {
+            header {
+                text-align: center;
+            }
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 10px;
+            }
+            nav a {
+                margin: 0;
+                text-align: center;
+            }
+            .content {
+                padding: 14px;
+            }
+            .content a {
+                word-break: break-word;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Osobní sekce - Kryštof Hanč</h1>
+    </header>
+    <nav>
+        <a href="index.html">Úvod</a>
+        <a href="krystof_hanc_web_o_me.html">O Mně</a>
+        <a href="krystof_hanc_web_moje_prace.html">Moje práce</a>
+        <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
+        <a href="krystof_hanc_web_osobni_povoleno.html">Osobní</a>
+    </nav>
+    <div class="content">
+        <h2>Tematické odkazy</h2>
+        <a href="fotky.html">Fotky</a>
+        <a href="myslenky.html">Myšlenky</a>
+        <a href="cesty.html">Cesty</a>
+        <a href="tvrda_skala.html">Tvrdá Skála</a>
+    </div>
+</body>
+</html>

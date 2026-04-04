@@ -23,6 +23,8 @@
             color: black;
             display: flex;
             justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 8px;
             padding: 10px 0;
         }
         nav a {
@@ -59,6 +61,26 @@
             text-align: left;
             margin-top: 2px;
         }
+        @media (max-width: 700px) {
+            header {
+                text-align: center;
+            }
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 10px;
+            }
+            nav a {
+                margin: 0;
+                text-align: center;
+            }
+            .content {
+                margin: 14px;
+            }
+            .content p {
+                max-width: none;
+            }
+        }
     </style>
 </head>
 <body>
@@ -66,11 +88,11 @@
         <h1>Webové stránky Kryštofa Hanče</h1>
     </header>
     <nav>
-        <a href="krystof_hanc_web.html">Úvod</a>
+        <a href="index.html">Úvod</a>
         <a href="krystof_hanc_web_o_me.html">O Mně</a>
         <a href="krystof_hanc_web_moje_prace.html">Moje práce</a>
         <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
-        <a href="krystof_hanc_web_osobni.html" onclick="checkPassword()">Osobní</a>
+        <a href="krystof_hanc_web_osobni_povoleno.html">Osobní</a>
     </nav>
     <div class="content">
         <h2>Kryštof Hanč</h2>

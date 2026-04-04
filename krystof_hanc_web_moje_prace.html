@@ -23,6 +23,8 @@
             color: black;
             display: flex;
             justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 8px;
             padding: 10px 0;
         }
         nav a {
@@ -78,6 +80,30 @@
             margin-top: 0;
             margin-bottom: 0;
         }
+        @media (max-width: 700px) {
+            header {
+                text-align: center;
+            }
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 10px;
+            }
+            nav a {
+                margin: 0;
+                text-align: center;
+            }
+            .content {
+                padding: 14px;
+            }
+            .work-item {
+                max-width: 100%;
+            }
+            .work-item img {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
     </style>
 <script>
     function openpdf(url) {
@@ -95,11 +121,11 @@
         <h1>Moje práce - Kryštof Hanč</h1>
     </header>
     <nav>
-        <a href="krystof_hanc_web.html">Úvod</a>
+        <a href="index.html">Úvod</a>
         <a href="krystof_hanc_web_o_me.html">O Mně</a>
         <a href="krystof_hanc_web_moje_prace.html">Moje práce</a>
         <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
-        <a href="krystof_hanc_web_osobni.html" onclick="checkPassword()">Osobní</a>
+        <a href="krystof_hanc_web_osobni_povoleno.html">Osobní</a>
     </nav>
     <div class="content">
         <h2>Seznam prací</h2>
