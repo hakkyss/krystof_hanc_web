@@ -13,7 +13,7 @@
             background-color: #FFFBD6;
         }
         header {
-            background-image: url('foto_uvod.jpeg');
+            background-image: url('foto_uvod.jpg');
             background-size: cover;
             background-position: center 40%;
             background-repeat: no-repeat;
@@ -22,6 +22,9 @@
             display: flex;
             align-items: center;
             padding: 10px 15px;
+        }
+        p.ex {
+            text-decoration: underline;
         }
         nav {
             background-color: #c7a60000;
@@ -45,44 +48,112 @@
         .content {
             padding: 20px;
         }
+        .scroll-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
         .work-item {
+            aspect-ratio: 1 / 1;
+            position: relative;
+            overflow: hidden;
             display: flex;
-            align-items: flex-start;
             flex-direction: column;
-            background: white;
+            justify-content: flex-end;
             padding: 15px;
+            padding-top: 60px;
             margin-bottom: 15px;
             cursor: pointer;
-            border-radius: 10px;
+            border-radius: 3px;
             box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
-            max-width: auto;
             transition: transform 0.3s ease;
+            color: rgb(1, 0, 0);
         }
+
+        .work-item h3 {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            margin: 0;
+            z-index: 2;
+            opacity: 0;
+            transform: translateY(-10px);
+            transition: opacity 0.35s ease, transform 0.35s ease;
+            font-size: x-small;
+            color: rgb(255, 220, 169);
+        }
+        .work-item::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0); /* start transparent */
+            transition: background 0.35s ease;
+            z-index: 1;
+            pointer-events: none;
+            border-radius: inherit;
+        }
+
+        .work-item:hover::before {
+            background: rgba(0,0,0,0.75); /* darken on hover/show text */
+        }
+        .work-item p,
+        .work-item .author {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.35s ease, transform 0.35s ease;
+            z-index: 2;
+            position: relative;
+            font-size: xx-small;
+        }
+
+        .work-item:hover h3,
+        .work-item:hover p,
+        .work-item:hover .author {
+            opacity: 1;
+            transform: translateY(0);
+            color: #fdf2aa;
+        }
+
         .work-item:hover {
             transform: scale(1.02);
-        }   
-        .work-item img {
-            width: 200px;
-            height: auto;
-            border-radius: 5px;
-            border: 2px solid #C7A500;
         }
         .description {
-            font-size: 1rem;
-            color: black;
+            font-size: xx-small;
+            color: rgb(173, 159, 127);
             line-height: 1.4;
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
             margin-bottom: 5px;
             margin-top: 5px;
+            color: #f6efab;
+            
         }
+
         .author {
             font-style: italic;
-            color: gray;
+            color: rgb(204, 179, 141);
             margin-top: 0;
             margin-bottom: 0;
+            font-size: x-small;
         }
+        .work-item img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+            pointer-events: none;
+        }        
+
+        .work-item > * {
+            position: relative;
+            z-index: 2;
+            }
+
         @media (max-width: 700px) {
             header {
                 text-align: center;
@@ -104,7 +175,8 @@
             }
             .work-item img {
                 width: 100%;
-                max-width: 320px;
+                max-width: 100%;
+                object-fit: cover;
             }
         }
     </style>
@@ -120,8 +192,9 @@
 </script>
 </head>
 <body>
-    <header>
+    <header >
         <h1>Moje práce - Kryštof Hanč</h1>
+        
     </header>
     <nav>
         <a href="index.html">Úvod</a>
@@ -130,10 +203,39 @@
         <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
         <a href="krystof_hanc_web_osobni_povoleno.html">Osobní</a>
     </nav>
-    <div class="content">
-        <h2>Seznam prací</h2>
+    <div class="content" >
+        <p class="ex" onclick="openpdf('portfolio_HANC.pdf')">Portfolio 2026 ke stažení ⚡</p.ex>
         <div class="scroll-container">
-            
+
+            <div class="work-item" onclick="openpdf('ATELIERY_II.pdf')">
+                <img src="ATELIERY_II.png" alt="Náhled práce 3">
+                <h3><light>Územní studie: </light>Marše–Kbetňany</h3>
+                <p>Územní studie vznikla pod pedagogickýám vedením Ing. Jaromíra Haince Ph.D. na rozvojovém území dnešních letňan. Havním cílem výstavby je vytvořit co nejvyšší udřžitelný počet nových bytů. Studie reaguje na poměrně exponovanou polohu místa. Vytváří institucionální prostředí, které bude ekonomicky funkční a zároveň výhodné pro rezidenty. Studie kromě hlavní ideje vytváří řadu tematických řešení v ohledu na polohu místa a vytyčené cíle.  </p>
+                <p class="author">Lucie Havleková, Kryštof Hanč (HaHa studio 2026)</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('ATELIERY_I.pdf')">
+                <img src="ATELIERY_I.png" alt="Náhled práce 3">
+                <h3>Celoměstská urbanistická koncepce: <strong>Cyklo–Praha</strong></h3>
+                <p>Celoměstská urbanistická koncepce pražské cylkodopravy vznikla pod vedením Ing. Jaromíra Haince Ph.D.Hlavním motivem práce je stavět cyklistickou infrastrukutu jako dopravní celek. Tedy dopravní systém propojující rezidenční areály města s pracovními a obslužnými jádry města. Výsledkem je prioritizovaná síť s patřičným vybavením. Projekt vznikl na základě analýz a tvoří výsledný návrh prosotorových a koncepční řešení a nutných opatření. 
+                     </p>
+                <p class="author">Kryštof Hanč, Lucie Havelková (HaHa studio 2026)</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('BAKALARKA.pdf')">
+                <img src="BAKALARKA.png" alt="Náhled práce 3">
+                <h3> Bakalářská práce: Pražské migrační procesy mezi lety 1998–2023</h3>
+                <p> Cílem bakalářské práce je vytvořit nástroj migračních matic. Následně skrz vytvořený ná-stroj konceptualizovat migrační procesy odehrávající se v pražském prostředí mezi lety 1998–2023. Dalším je cílem odhalit vývoj, prostorová specifika a společenské souvislosti konceptualizovaných migračních procesů.  Mezi klíčová zjištění práce patří odhalení role metropolizace v rámci pražského osídlení, odhalení někte-rých dosud nepopsaných migračních procesů, vysvětlení vývoje a prostorových vzorců jed-notlivých migračních procesů (například: suburbanizace, reurbanizace, counter-urbanizace), identifikace migračních charakteristik konkrétních lokalit a zhodnocení vlivu celospolečen-ských událostí na migrační dynamiku. </p>
+                <p class="author">Kryštof Hanč (2025)</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('STRASBURK.pdf')">
+                <img src="STRASBURK.png" alt="Náhled práce 3">
+                <h3>Public services and amenities</h3>
+                <p>...</p>
+                <p class="author">... (202.)</p>
+            </div>            
+
             <div class="work-item" onclick="window.open('clusters_barcelona.ipynb', '_blank')">
                 <img src="gender_nationality_choro.png" alt="Clustering analysis">
                 <h3>Socio-economical structure of Barcelona</h3>
@@ -145,6 +247,13 @@
                 <p class="author">Kryštof Hanč (2026) – v rámci předmětu Spatial data analysis</p>
             </div>
             
+            <div class="work-item" onclick="openpdf('LIVING_IN_RONDEL.pdf')">
+                <img src="LIVING_IN_RONDEL.png" alt="living in the rondel">
+                <h3>Living in Rondel</h3>
+                <p>...</p>
+                <p class="author">... (202.)</p>
+            </div>   
+
             <div class="work-item" onclick="openpdf('analyza_ukrajinskch_azylantu_na_urovni_obci.pdf')">
                 <img src="nahled_uk_analyza_obce.png" alt="Analýza ukrajinských uprchlíků na úrovni obcí">
                 <h3>Analýza rozmístění ukrajinských uprchlíků na úrovni obcí</h3>
@@ -153,7 +262,7 @@
             </div>
 
             <div class="work-item" onclick="openpdf('analyza_autobusovych_zastavek_nymburk.pdf')">
-                <img src="nahled_autobusove_zastavky.png" alt= "analýza autobusových zastávek Nymburk" >
+                <img src="NYMBURK_ZASTAVKY.png" alt= "analýza autobusových zastávek Nymburk" >
                 <h3>Analýza autobusových zastávek Nymburk</h3>
                 <p> Mapa hodnotí efektivitu autobusové dopravy v Nymburce a vypracovává varianty umístění nových zastávek. Byla vypracována v rámci předmětu Aplikace GIS v sociální geografii</p>
                 <p class="author">Kryětof Hanč (2024)</p>
