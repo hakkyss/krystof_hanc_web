@@ -190,6 +190,8 @@
         window.location.href = "https://mdc.natur.cuni.cz/data/datahub/map_viewer/student_outputs/thematic_cartography/2023/hanc_krystof.html";
     }
 </script>
+    <!-- Živá fotka v hlavičce: blikající zářivka, kývající se trubka a svítící oči -->
+    <script src="foto_animace.js" defer></script>
 </head>
 <body>
     <header >
@@ -206,6 +208,34 @@
     <div class="content" >
         <p class="ex" onclick="openpdf('portfolio_HANC.pdf')">Portfolio 2026 ke stažení ⚡</p.ex>
         <div class="scroll-container">
+
+            <div class="work-item" onclick="openpdf('ATLAS_VODY_KOLINSKO.pdf')">
+                <img src="ATLAS_VODY_KOLINSKO.jpg" alt="Atlas vody v krajině – Kolínsko">
+                <h3>Atlas vody v krajině – Kolínsko</h3>
+                <p>Série osmi map tvoří malý atlas hydrologického systému Kolínska: povodí a vodní síť, záplavová území, nivy a vodní biotopy s melioracemi, erozní ohroženost půdních bloků, výnosové hladiny půd a odtokové poměry se zaniklými nádržemi. Na jejich základě práce vymezuje dva sektory s odlišným vodním režimem – levý a pravý břeh Labe – a ukazuje jejich problémy i potenciál pro zadržení vody v krajině.</p>
+                <p class="author">Adéla Nováková, Christian Tomeček, Kryštof Hanč (2026) – v rámci předmětu Plánování územního rozvoje</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('MIGRACE_KOLINSKO.pdf')">
+                <img src="MIGRACE_KOLINSKO.jpg" alt="Migrace a přirozený přírůstek obyvatel – Kolínsko 1995–2025">
+                <h3>Migrace a přirozený přírůstek obyvatel – Kolínsko 1995–2025</h3>
+                <p>Analýza přirozené měny a migrace v obcích ORP Kolín ve třech obdobích (1995–2005, 2006–2015, 2016–2025) pomocí Webbova diagramu a mapy populačních režimů. Populační růst Kolínska stojí téměř výhradně na migraci, kterou formuje lokální suburbanizace Kolína a postupně sílící suburbanizační zázemí Prahy. Klíčovým faktorem růstu obcí je jejich dopravní a funkční integrace.</p>
+                <p class="author">Adéla Nováková, Christian Tomeček, Kryštof Hanč (2026) – v rámci předmětu Plánování územního rozvoje</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('DOJIZDKA_KOLINSKO.pdf')">
+                <img src="DOJIZDKA_KOLINSKO.jpg" alt="Dojížďkový region Kolínsko 2021 a 2022/23">
+                <h3>Dojížďkový region Kolínsko 2021 a 2022/23</h3>
+                <p>Vymezení dojížďkového regionu Kolína z dat mobilních operátorů za podzim 2021 a zimu 2022/2023. Obce jsou zařazeny podle podílu vyjížďky do Kolína na celkové vyjížďce s podmínkou prostorové spojitosti. Výsledný region je vymezen 25% hranicí podílu, odděluje samostatný region Kutné Hory a zahrnuje spádové území Uhlířských Janovic.</p>
+                <p class="author">Adéla Nováková, Christian Tomeček, Kryštof Hanč (2026) – v rámci předmětu Plánování územního rozvoje</p>
+            </div>
+
+            <div class="work-item" onclick="openpdf('TURISTIKA_KOLINSKO.pdf')">
+                <img src="TURISTIKA_KOLINSKO.jpg" alt="Turistické cíle – Kolínsko 2026">
+                <h3>Turistické cíle – Kolínsko 2026</h3>
+                <p>Mapování turistických cílů, atrakcí a kulturních akcí v ORP Kolín a hodnocení, zda území dokáže udržet návštěvníka déle než jeden den. Nabídka je převážně lokálního významu; potenciál pro delší pobyt mají sportovní areály s ubytováním, tematická síť skanzenu a bojišť u Kouřimi a areály vodních sportů na Labi v Týnci nad Labem.</p>
+                <p class="author">Adéla Nováková, Christian Tomeček, Kryštof Hanč (2026) – v rámci předmětu Plánování územního rozvoje</p>
+            </div>
 
             <div class="work-item" onclick="openpdf('ATELIERY_II.pdf')">
                 <img src="ATELIERY_II.png" alt="Náhled práce 3">
@@ -236,7 +266,7 @@
                 <p class="author">... (202.)</p>
             </div>            
 
-            <div class="work-item" onclick="window.open('clusters_barcelona.ipynb', '_blank')">
+            <div class="work-item" onclick="window.open('clusters_barcelona.html', '_blank')">
                 <img src="gender_nationality_choro.png" alt="Clustering analysis">
                 <h3>Socio-economical structure of Barcelona</h3>
                 <p> This project explores the underlying fabric of Barcelona by analyzing how different population groups and economic levels are distributed across the city. Using Open Data BCN, I performed a clustering analysis to move beyond simple neighborhood names and instead identify the "true" functional zones of the city based on who lives there and their economic standing. 

@@ -1,0 +1,73 @@
+/* ===== Úvodní animace (intro.js) ===== */
+
+/* Během animace: stránka je schovaná a nedá se scrollovat */
+html.intro-active body {
+    overflow: hidden;
+}
+html.intro-active header,
+html.intro-active nav,
+html.intro-active .content {
+    opacity: 0;
+}
+html.intro-active header {
+    filter: blur(14px);
+}
+html.intro-active nav,
+html.intro-active .content {
+    transform: translateY(18px);
+}
+
+/* Rozplynutí do podoby stránky */
+html.intro-reveal header,
+html.intro-reveal nav,
+html.intro-reveal .content {
+    opacity: 1;
+    filter: none;
+    transform: none;
+    transition: opacity 1.3s ease, filter 1.8s ease, transform 1.2s ease;
+}
+html.intro-reveal nav {
+    transition-delay: 0.9s;
+}
+html.intro-reveal .content {
+    transition-delay: 1.2s;
+}
+
+/* Vrstva s plátnem přes celou obrazovku */
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background-color: #FFFBD6;
+    cursor: pointer;
+    transition: opacity 0.45s ease;
+}
+#intro.intro-transparent {
+    background-color: transparent;
+}
+#intro.intro-done {
+    opacity: 0;
+    pointer-events: none;
+}
+#intro canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.intro-skip {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font-family: 'Bahnschrift', sans-serif;
+    font-size: 0.95rem;
+    color: #FFFBD6;
+    background-color: rgba(40, 38, 30, 0.55);
+    border: 1px solid rgba(255, 251, 214, 0.5);
+    border-radius: 5px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.intro-skip:hover {
+    background-color: #575757;
+}
