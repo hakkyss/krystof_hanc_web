@@ -89,6 +89,8 @@
         }
     </style>
     <!-- Živá fotka v hlavičce: blikající zářivka, kývající se trubka a svítící oči -->
+    <script src="heslo.js"></script>
+    <script>requirePassword();</script>
     <script src="foto_animace.js" defer></script>
 </head>
 <body>
@@ -100,7 +102,7 @@
         <a href="krystof_hanc_web_o_me.html">O Mně</a>
         <a href="krystof_hanc_web_moje_prace.html">Moje práce</a>
         <a href="krystof_hanc_web_kontakty.html">Kontakt</a>
-        <a href="krystof_hanc_web_osobni_povoleno.html">Osobní</a>
+        <a href="krystof_hanc_web_osobni_povoleno.html" onclick="return checkPassword();">Osobní</a>
     </nav>
     <div class="content">
         <h2>Tematické odkazy</h2>
